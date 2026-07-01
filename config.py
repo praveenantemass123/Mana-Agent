@@ -100,7 +100,7 @@ def get_gemini_client() -> Any:
 from typing import Any
 
 # Recommended model names
-PRIMARY_MODEL = "gemini-2.5-pro"
+PRIMARY_MODEL = "gemini-2.5-flash"
 PRO_MODEL = "gemini-2.5-pro"
 
 import time
